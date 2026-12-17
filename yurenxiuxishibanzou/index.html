@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>愉人休息室伴奏_卡拉OK无人声伴奏_高清伴奏下载</title>
+<meta name="description" content="愉人休息室伴奏提供愉人歌曲无人声卡拉OK伴奏、高清伴奏试听与不同调性版本，适合练歌、点歌与小型演出使用。">
+<meta name="keywords" content="愉人休息室伴奏,愉人休息室伴奏下载,愉人休息室karaoke,愉人休息室无人声,愉人休息室原版伴奏">
+<meta property="og:title" content="愉人休息室伴奏_卡拉OK无人声伴奏_高清伴奏下载">
+<meta property="og:description" content="愉人休息室伴奏专题，汇集无人声卡拉OK、调性说明与选曲指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-2:#18a19b;
+  --brand-soft:#e5f5f4;
+  --accent:#e7a33e;
+  --ink:#172623;
+  --ink-2:#405451;
+  --line:#dbe8e6;
+  --paper:#ffffff;
+  --wash:#f4faf9;
+  --shadow:0 10px 30px rgba(12,52,49,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  font-size:1rem;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.wrap{width:min(1180px,94%);margin:0 auto}
+.bar{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.08rem;color:var(--ink);letter-spacing:.5px;white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 6px 16px rgba(15,111,108,.28);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{padding:.5rem .75rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;transition:.2s}
+.nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.nav a[aria-current="page"]{background:var(--brand-soft);color:var(--brand)}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.hero{
+  background:
+    radial-gradient(900px 480px at 82% -10%,rgba(24,161,155,.20),transparent 60%),
+    radial-gradient(700px 420px at 8% 110%,rgba(231,163,62,.18),transparent 62%),
+    var(--wash);
+  padding:4.2rem 0 3.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);padding:.35rem .8rem;border-radius:999px;font-size:.82rem;color:var(--brand);font-weight:700}
+h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.28;margin:1rem 0 .9rem;letter-spacing:-.5px}
+.hero p{color:var(--ink-2);font-size:1.03rem;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.8rem 1.5rem;font-weight:700;border:1.6px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(15,111,108,.28)}
+.btn-primary:hover{background:#0c5c59;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand);background:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.1rem;
+  box-shadow:var(--shadow);
+}
+.hero-card figure{margin:0;border-radius:16px;overflow:hidden;position:relative}
+.hero-card figcaption{
+  position:absolute;left:12px;bottom:12px;background:rgba(15,111,108,.88);color:#fff;
+  font-size:.8rem;padding:.3rem .7rem;border-radius:999px;
+}
+.player-row{display:flex;align-items:center;gap:.75rem;margin-top:.9rem}
+.play-dot{width:42px;height:42px;border-radius:50%;background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;font-size:1rem}
+.play-dot:hover{background:#0c5c59}
+.wave{flex:1;display:flex;align-items:flex-end;gap:3px;height:34px}
+.wave i{display:block;width:4px;background:var(--brand-2);border-radius:2px;opacity:.35;height:8px}
+.play-dot.on ~ .wave i{animation:bounce 1.05s ease-in-out infinite;opacity:.85}
+.wave i:nth-child(2){animation-delay:.1s}
+.wave i:nth-child(3){animation-delay:.2s}
+.wave i:nth-child(4){animation-delay:.3s}
+.wave i:nth-child(5){animation-delay:.15s}
+.wave i:nth-child(6){animation-delay:.05s}
+.wave i:nth-child(7){animation-delay:.25s}
+.wave i:nth-child(8){animation-delay:.35s}
+@keyframes bounce{0%,100%{height:8px}50%{height:32px}}
+.track-meta{font-size:.85rem;color:var(--ink-2)}
+
+section{padding:3.6rem 0}
+.sec-head{max-width:760px;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:.3rem 0 .6rem;letter-spacing:-.3px}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.14em;text-transform:uppercase}
+
+.alt{background:var(--wash);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 特性网格 */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe2df}
+.feature .ico{width:42px;height:42px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:1.1rem;font-weight:800;margin-bottom:.7rem}
+.feature h3{margin:0 0 .4rem;font-size:1.04rem}
+.feature p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* 曲目 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search{
+  flex:1 1 240px;max-width:340px;position:relative;
+}
+.search input{
+  width:100%;padding:.68rem .9rem .68rem 2.3rem;border-radius:999px;border:1.6px solid var(--line);
+  background:#fff;color:var(--ink);
+}
+.search input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(24,161,155,.14)}
+.search::before{content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.85rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1.6px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.track{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.track:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.track img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.track-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.track-body h3{margin:0;font-size:1.02rem}
+.track-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.tagrow{display:flex;flex-wrap:wrap;gap:.35rem}
+.tag{font-size:.76rem;background:var(--brand-soft);color:var(--brand);padding:.16rem .55rem;border-radius:999px;font-weight:600}
+.actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1.4px solid var(--line);background:#fff;
+  border-radius:999px;padding:.36rem .8rem;font-size:.84rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#3b2600;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 调性表 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand);font-weight:800;white-space:nowrap}
+tbody tr:hover{background:#f7fdfc}
+tbody tr:last-child td{border-bottom:0}
+
+/* 指南 */
+.guide{display:grid;grid-template-columns:1.15fr .85fr;gap:1.8rem;align-items:start}
+.steps{counter-reset:s;display:grid;gap:.9rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem 1.1rem 3.2rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1rem;top:1.05rem;width:28px;height:28px;border-radius:9px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.88rem;
+}
+.step h3{margin:0 0 .3rem;font-size:1rem}
+.step p{margin:0;color:var(--ink-2);font-size:.93rem}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.aside-card figure{margin:0 0 .9rem;border-radius:14px;overflow:hidden}
+.aside-card h3{margin:0 0 .5rem;font-size:1.05rem}
+.aside-card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:transform .22s,box-shadow .22s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article time{font-size:.8rem;color:var(--brand);font-weight:700}
+.article h3{margin:0;font-size:1.04rem}
+.article p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+details[open]{border-color:#bfe2df;box-shadow:0 6px 18px rgba(12,52,49,.07)}
+summary{
+  cursor:pointer;list-style:none;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800;transition:.2s}
+details[open] summary::after{content:"－"}
+details p{margin:0;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#0a5451);
+  color:#fff;border-radius:24px;padding:2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.cta h2{margin:.3rem 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff}
+.cta p{margin:0;color:#d3ebe9}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand)}
+.cta .btn-primary{background:var(--accent);color:#3b2600;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.cta .btn-primary:hover{background:#f0b45a;color:#3b2600}
+
+footer{background:#0d2b29;color:#c6dcd9;padding:2.6rem 0 1.6rem;margin-top:3.4rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer a{color:#c6dcd9;font-size:.9rem}
+footer a:hover{color:#fff;text-decoration:underline}
+footer p{font-size:.9rem;margin:.3rem 0 0}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#8fb1ae;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0d2b29;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,32,30,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:300;opacity:0;pointer-events:none;transition:.24s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:440px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(14px);transition:.24s;
+}
+.modal.show .modal-box{transform:none}
+.modal-box h3{margin:0 0 .5rem;font-size:1.12rem}
+.modal-box p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem}
+.modal-box input, .modal-box textarea{
+  width:100%;border:1.6px solid var(--line);border-radius:12px;padding:.6rem .8rem;margin-bottom:.7rem;
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(15,111,108,.35);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:#0c5c59}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .features,.tracks{grid-template-columns:repeat(2,1fr)}
+  .guide{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav{
+    position:absolute;top:66px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;
+    transform:translateY(-8px);opacity:0;pointer-events:none;transition:.22s;box-shadow:0 18px 34px rgba(12,52,49,.12);
+  }
+  .nav.open{transform:none;opacity:1;pointer-events:auto}
+  .nav a{padding:.75rem .8rem}
+  .hero{padding:2.8rem 0 2.4rem}
+  section{padding:2.6rem 0}
+  .features,.tracks,.news{grid-template-columns:1fr}
+  .cta{padding:1.5rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="愉人休息室伴奏 首页">
+      <span class="logo-mark" aria-hidden="true">愉</span><span>愉人休息室伴奏</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#top" aria-current="page">首页</a>
+      <a href="#features">伴奏优势</a>
+      <a href="#tracks">热门曲目</a>
+      <a href="#keys">调性参考</a>
+      <a href="#guide">选歌指南</a>
+      <a href="#news">伴奏资讯</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">无人声实录 · 高清分层</span>
+        <h1>愉人休息室伴奏：更懂歌手体感的卡拉OK伴奏</h1>
+        <p>我们收录音区真实乐器与数字化混音的双轨版本，让愉人休息室伴奏在练歌、点歌和小型演出中保持干净人声空间。每一版都标注调性、速度与人声起唱位置，方便你快速找到合适的愉人休息室伴奏版本。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#tracks">试听热门伴奏</a>
+          <a class="btn btn-ghost" href="#guide">查看选歌指南</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80" alt="录音室中话筒与调音台，用于愉人休息室伴奏录制" loading="lazy">
+          <figcaption>愉人休息室伴奏 · 录音棚实景</figcaption>
+        </figure>
+        <div class="player-row">
+          <button class="play-dot" id="playBtn" aria-label="试听愉人休息室伴奏片段" aria-pressed="false">▶</button>
+          <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <p class="track-meta" id="playMeta">当前片段：愉人休息室伴奏 · 原调女生版（示例试听）</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">伴奏优势</span>
+        <h2>为什么歌手愿意反复使用愉人休息室伴奏</h2>
+        <p>愉人休息室伴奏的制作并不只是“去掉人声”。我们从编曲层、动态范围、起唱提示三个维度重新整理，让伴奏更接近现场乐队的手感。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>干净的人声频段留白</h3>
+          <p>愉人休息室伴奏在 800Hz 至 3kHz 做了轻度衰减处理，为演唱留出空间，避免与主唱音色打架，长时间练歌也不容易疲劳。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>多调性可选</h3>
+          <p>常见的原调、降一调与降两调版本一并提供，愉人休息室伴奏的调性标签清晰，男女对唱曲目另有升调参考版本。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>节奏与起唱提示</h3>
+          <p>每首愉人休息室伴奏附带速度 BPM 与起唱秒数，配合节拍器练习能更快稳定气息与进入点。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>分层音轨结构</h3>
+          <p>鼓组、贝斯、键盘、吉他分层保留，愉人休息室伴奏既可整轨播放，也可按需模拟小场地的音量平衡。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>统一响度标准</h3>
+          <p>愉人休息室伴奏按统一响度整理，切换曲目时不需要频繁调整音量，适合连续点歌与串烧排练。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>清晰的版权说明</h3>
+          <p>愉人休息室伴奏的使用范围、适用场景与授权方式在页面内明确标注，个人练歌与商业场合分开说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="tracks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">热门曲目</span>
+        <h2>愉人休息室伴奏热门榜</h2>
+        <p>按情绪与调性分类的愉人休息室伴奏曲目，支持关键词搜索与标签筛选。点击收藏可标记你想练习的版本。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search">
+          <label class="skip" for="q">搜索曲目</label>
+          <input id="q" type="search" placeholder="搜索曲名或调性，如 女调 / 慢板" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="慢板">慢板</button>
+          <button class="chip" data-tag="快歌">快歌</button>
+          <button class="chip" data-tag="对唱">对唱</button>
+          <button class="chip" data-tag="女调">女调</button>
+          <button class="chip" data-tag="男调">男调</button>
+        </div>
+      </div>
+      <div class="tracks" id="trackGrid">
+        <article class="track" data-tags="慢板 女调" data-title="夜色回声 女调慢板">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=80" alt="舞台灯光下的演唱者，对应夜色回声愉人休息室伴奏演绎场景" loading="lazy">
+          <div class="track-body">
+            <h3>夜色回声 · 女调慢板</h3>
+            <p>钢琴前奏较长，适合气息练习；BPM 72，起唱在第 18 秒。</p>
+            <div class="tagrow"><span class="tag">慢板</span><span class="tag">女调</span><span class="tag">原调</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">128</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-link="#tracks">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="track" data-tags="快歌 男调" data-title="街角奔跑 男调快歌">
+          <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=80" alt="人群挥手合唱的演出画面，呈现街角奔跑愉人休息室伴奏的快歌气氛" loading="lazy">
+          <div class="track-body">
+            <h3>街角奔跑 · 男调快歌</h3>
+            <p>鼓点密集，副歌层次丰富；BPM 128，适合热场串烧。</p>
+            <div class="tagrow"><span class="tag">快歌</span><span class="tag">男调</span><span class="tag">降一调</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">96</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-link="#tracks">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="track" data-tags="对唱 女调" data-title="海面来信 对唱">
+          <img src="https://images.unsplash.com/photo-1461784121038-f088ca1e7714?auto=format&fit=crop&w=700&q=80" alt="吉他与人声合作的现场录音，展示海面来信愉人休息室伴奏男女对唱版本" loading="lazy">
+          <div class="track-body">
+            <h3>海面来信 · 男女对唱</h3>
+            <p>双声部标注进入顺序，女声段与男声段可分别练习。</p>
+            <div class="tagrow"><span class="tag">对唱</span><span class="tag">女调</span><span class="tag">原调</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">154</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-link="#tracks">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="track" data-tags="慢板 男调" data-title="旧站台 男调慢板">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=80" alt="夜色中的城市街景，作为旧站台愉人休息室伴奏歌曲封面图" loading="lazy">
+          <div class="track-body">
+            <h3>旧站台 · 男调慢板</h3>
+            <p>弦乐铺底较厚，副歌有长音拖腔；BPM 68，共 4 分 12 秒。</p>
+            <div class="tagrow"><span class="tag">慢板</span><span class="tag">男调</span><span class="tag">降两调</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">72</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-link="#tracks">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="track" data-tags="快歌 女调" data-title="午后汽水 女调快歌">
+          <img src="https://images.unsplash.com/photo-1524650359799-842906ca1c06?auto=format&fit=crop&w=700&q=80" alt="阳光下的彩排现场，对应午后汽水愉人休息室伴奏轻快风格" loading="lazy">
+          <div class="track-body">
+            <h3>午后汽水 · 女调快歌</h3>
+            <p>带口哨与手鼓元素，节奏跳跃；适合加入互动点歌。</p>
+            <div class="tagrow"><span class="tag">快歌</span><span class="tag">女调</span><span class="tag">升一调</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">113</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-link="#tracks">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="track" data-tags="对唱 男调" data-title="双向车道 对唱男调">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=80" alt="双人耳机的录音室场景，表现双向车道愉人休息室伴奏对唱版本" loading="lazy">
+          <div class="track-body">
+            <h3>双向车道 · 对唱男调</h3>
+            <p>副歌交替演唱，和声轨保留清晰空间，便于分工练习。</p>
+            <div class="tagrow"><span class="tag">对唱</span><span class="tag">男调</span><span class="tag">原调</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">88</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-link="#tracks">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="empty" hidden>没有找到匹配的愉人休息室伴奏，试试切换标签或更换关键词。</p>
+    </div>
+  </section>
+
+  <section id="keys">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">调性参考</span>
+        <h2>愉人休息室伴奏调性与速度对照</h2>
+        <p>下表整理了常见愉人休息室伴奏的调性区间与适用音域，供你根据自身音域选择合适版本。表格可左右滑动查看完整内容。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">愉人休息室伴奏调性对照表</caption>
+          <thead>
+            <tr><th scope="col">曲目</th><th scope="col">原调</th><th scope="col">推荐降调</th><th scope="col">BPM</th><th scope="col">适用音域</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>夜色回声</td><td>F#</td><td>F / E</td><td>72</td><td>中低音区女声</td></tr>
+            <tr><td>街角奔跑</td><td>D</td><td>C# / C</td><td>128</td><td>中高音区男声</td></tr>
+            <tr><td>海面来信</td><td>G</td><td>F#</td><td>84</td><td>男女中音区</td></tr>
+            <tr><td>旧站台</td><td>A</td><td>G / F#</td><td>68</td><td>低音区男声</td></tr>
+            <tr><td>午后汽水</td><td>B</td><td>降半音检查</td><td>118</td><td>明亮女声</td></tr>
+            <tr><td>双向车道</td><td>E</td><td>D#</td><td>92</td><td>对唱中音区</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">选歌指南</span>
+        <h2>四步找到适合自己的愉人休息室伴奏</h2>
+        <p>从音域测试到现场试音，按步骤操作能明显减少“唱到副歌上不去”的情况，也让愉人休息室伴奏的练习更有效率。</p>
+      </div>
+      <div class="guide">
+        <div class="steps">
+          <article class="step">
+            <h3>先测自己的舒适音域</h3>
+            <p>用手机录音哼唱上下行音阶，找出不费力且不破音的两端音。选择愉人休息室伴奏时，优先挑选落在这段区间内的版本，而不是一味追求原调。</p>
+          </article>
+          <article class="step">
+            <h3>确认调性与速度标签</h3>
+            <p>在愉人休息室伴奏列表中选择调性标签，再结合 BPM 判断节奏难度。慢板适合练气息与咬字，快歌适合训练换气与律动。</p>
+          </article>
+          <article class="step">
+            <h3>试听前奏与起唱点</h3>
+            <p>愉人休息室伴奏通常标注起唱秒数，试听时重点关注前奏长度与进入方式，提前记住进唱提示，可减少现场抢拍。</p>
+          </article>
+          <article class="step">
+            <h3>排练后调整监听音量</h3>
+            <p>在愉人休息室伴奏播放时，把监听音量调至略低于人声的位置，保留监听反馈，避免越唱越用力，影响音色稳定性。</p>
+          </article>
+        </div>
+        <aside class="aside-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80" alt="调音师在工作台调整愉人休息室伴奏监听音量" loading="lazy">
+          </figure>
+          <h3>现场试音小贴士</h3>
+          <p>使用愉人休息室伴奏登台时，先请调音师预留人声通道余量；若场地混响较大，可适度降低伴奏高频，让人声更容易被听见。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">伴奏资讯</span>
+        <h2>愉人休息室伴奏近期动态</h2>
+        <p>围绕愉人休息室伴奏的更新、录音手记与使用答疑，帮助你了解版本迭代内容。</p>
+      </div>
+      <div class="news">
+        <article class="article">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季更新：六首愉人休息室伴奏完成响度重制</h3>
+          <p>本次更新覆盖慢板与对唱类愉人休息室伴奏，统一响度后连续点歌更平顺，副歌动态保留更自然。</p>
+        </article>
+        <article class="article">
+          <time datetime="2026-11-21">2026 年 11 月 21 日</time>
+          <h3>录音手记：愉人休息室伴奏如何保留鼓组颗粒感</h3>
+          <p>制作团队分享了愉人休息室伴奏在鼓组处理上的思路，通过避免过度压缩，让节奏型更有现场呼吸感。</p>
+        </article>
+        <article class="article">
+          <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+          <h3>对唱曲目增补：愉人休息室伴奏新增双声部提示</h3>
+          <p>针对对唱曲目，愉人休息室伴奏加入了清晰的进入顺序标注，男女声段可在列表中分别筛选。</p>
+        </article>
+        <article class="article">
+          <time datetime="2026-10-26">2026 年 10 月 26 日</time>
+          <h3>使用提示：愉人休息室伴奏收藏与练习清单</h3>
+          <p>把常练的愉人休息室伴奏加入收藏后，可形成个人练习清单，按调性分组复习更省时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于愉人休息室伴奏的常见问题</h2>
+        <p>以下问题整理自练歌者与演出者的高频提问，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>愉人休息室伴奏是无人声版本吗？</summary>
+          <p>是的，愉人休息室伴奏按要求提供无人声版本，并保留必要的和声与节奏提示，方便歌手跟唱与排练。</p>
+        </details>
+        <details>
+          <summary>如何选择合适的愉人休息室伴奏调性？</summary>
+          <p>建议先测出自己的舒适音域，再对照列表中的原调与降调版本。如果副歌吃力，可优先尝试降一调或降两调的愉人休息室伴奏。</p>
+        </details>
+        <details>
+          <summary>愉人休息室伴奏可以用于商业演出吗？</summary>
+          <p>页面标注了使用范围，个人练歌与商业场合的授权方式不同。商业使用前请确认对应愉人休息室伴奏的授权说明。</p>
+        </details>
+        <details>
+          <summary>为什么同一首歌有多个愉人休息室伴奏版本？</summary>
+          <p>为了适配不同音域与节奏偏好，愉人休息室伴奏会提供原调、升调、降调等版本，速度与配器也会略有差别。</p>
+        </details>
+        <details>
+          <summary>收藏的愉人休息室伴奏会保留吗？</summary>
+          <p>收藏状态会保存在当前浏览器的本地记录中，更换设备后需要重新标记收藏的愉人休息室伴奏。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="kicker" style="color:#9fe0dc">开始练歌</span>
+          <h2>找到你的下一首愉人休息室伴奏</h2>
+          <p>从调性、速度到起唱提示，愉人休息室伴奏帮你把练歌过程变得更有计划。收藏喜欢的版本，随时回到练习清单。</p>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#tracks">前往曲目列表</a>
+          <button class="btn btn-ghost" id="openSubmit" type="button">推荐一首伴奏</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>愉人休息室伴奏</h4>
+        <p>专注无人声卡拉OK伴奏的整理与试听，覆盖练歌、点歌与小型演出场景。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">伴奏优势</a></li>
+          <li><a href="#tracks">热门曲目</a></li>
+          <li><a href="#keys">调性参考</a></li>
+          <li><a href="#guide">选歌指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">伴奏资讯</a></li>
+          <li><a href="#tracks">收藏与筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#top">愉人休息室伴奏工作室</a></li>
+          <li><a href="#faq">版本咨询与反馈</a></li>
+          <li><a href="#faq">授权说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 愉人休息室伴奏 · 保留所有权利</span>
+      <span>页面内容与编号仅为展示用途</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">推荐一首愉人休息室伴奏</h3>
+    <p>请填写曲名与调性，我们会整理到后续版本的愉人休息室伴奏清单中。</p>
+    <input type="text" id="submitName" placeholder="曲名，例如：夜色回声" aria-label="曲名">
+    <input type="text" id="submitKey" placeholder="调性，例如：女调降一调" aria-label="调性">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeModal" type="button">关闭</button>
+      <button class="btn btn-primary" id="sendModal" type="button">提交推荐</button>
+    </div>
+  </div>
+</div>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 试听按钮 */
+  var playBtn=document.getElementById('playBtn');
+  var playMeta=document.getElementById('playMeta');
+  playBtn.addEventListener('click',function(){
+    var on=playBtn.getAttribute('aria-pressed')==='true';
+    playBtn.setAttribute('aria-pressed',on?'false':'true');
+    playBtn.classList.toggle('on',!on);
+    playBtn.textContent=on?'▶':'■';
+    playMeta.textContent=on?'当前片段：愉人休息室伴奏 · 原调女生版（示例试听）':'正在试听：愉人休息室伴奏 · 原调女生版（片段）';
+    showToast(on?'已暂停试听':'开始试听愉人休息室伴奏片段');
+  });
+
+  /* 搜索与标签筛选 */
+  var q=document.getElementById('q');
+  var chips=document.querySelectorAll('#chips .chip');
+  var tracks=document.querySelectorAll('#trackGrid .track');
+  var noResult=document.getElementById('noResult');
+  var currentTag='all';
+  function filterTracks(){
+    var kw=q.value.trim().toLowerCase();
+    var visible=0;
+    tracks.forEach(function(t){
+      var title=(t.dataset.title||'').toLowerCase();
+      var text=t.textContent.toLowerCase();
+      var tags=t.dataset.tags||'';
+      var matchTag=currentTag==='all'||tags.indexOf(currentTag)>-1;
+      var matchKw=!kw||title.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var show=matchTag&&matchKw;
+      t.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.hidden=visible!==0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentTag=c.dataset.tag;
+      filterTracks();
+    });
+  });
+  q.addEventListener('input',filterTracks);
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      var num=btn.querySelector('.num');
+      var n=parseInt(num.textContent,10);
+      if(on){num.textContent=n-1;}else{num.textContent=n+1;}
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.firstChild.textContent=on?'♥ ':'♥ ';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏该伴奏':'已加入愉人休息室伴奏收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+btn.dataset.link;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');}).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal=document.getElementById('modal');
+  var openSubmit=document.getElementById('openSubmit');
+  var closeModal=document.getElementById('closeModal');
+  var sendModal=document.getElementById('sendModal');
+  function openM(){modal.classList.add('show');document.getElementById('submitName').focus();}
+  function closeM(){modal.classList.remove('show');}
+  openSubmit.addEventListener('click',openM);
+  closeModal.addEventListener('click',closeM);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeM();});
+  sendModal.addEventListener('click',function(){
+    var name=document.getElementById('submitName').value.trim();
+    if(!name){showToast('请先填写曲名');document.getElementById('submitName').focus();return;}
+    closeM();
+    showToast('已收到推荐：'+name);
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show'))closeM();});
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"愉人休息室伴奏",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"愉人休息室伴奏专题网站，提供无人声卡拉OK伴奏试听、调性说明与选歌指南。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"愉人休息室伴奏工作室",
+  "url":"https://example.com/",
+  "description":"专注愉人休息室伴奏的整理、试听与调性标注服务。",
+  "foundingDate":"2026-01-01"
+}
+</script>
+</body>
+</html>
